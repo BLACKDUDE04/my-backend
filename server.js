@@ -79,8 +79,9 @@ const server = http.createServer(app);
 
 // 🔥 SOCKET.IO SETUP
 const io = new Server(server, {
-  cors: {
-    origin: "*",
+    cors: {
+    origin: "https://multibill.netlify.app",
+    methods: ["GET", "POST"],
   },
 });
 
