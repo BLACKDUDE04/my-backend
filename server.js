@@ -36,7 +36,7 @@ const app = express();
 
 /* ------------------ MIDDLEWARE ------------------ */
 app.use(cors({
-  origin: "https://multibill.netlify.app/",
+  origin: "https://multibill.netlify.app",
   credentials: true
 }));
 app.use(express.json({ limit: "10mb" }));
